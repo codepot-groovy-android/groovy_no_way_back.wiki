@@ -1,4 +1,4 @@
-1. Copy this code snippets to your `gradle.build`
+Copy this code snippets to your `gradle.build`
 ```
 buildscript {
     repositories {
@@ -14,5 +14,3 @@ buildscript {
 `apply plugin: 'groovyx.grooid.groovy-android'`
 
 `compile 'org.codehaus.groovy:groovy:2.4.3:grooid'`
-
-2. Your job is done :)
