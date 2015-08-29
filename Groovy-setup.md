@@ -14,3 +14,12 @@ buildscript {
 `apply plugin: 'groovyx.grooid.groovy-android'`
 
 `compile 'org.codehaus.groovy:groovy:2.4.3:grooid'`
+
+```
+project.androidGroovy {
+    options {
+        sourceCompatibility = '1.7'
+        targetCompatibility = '1.7'
+    }
+}
+```
